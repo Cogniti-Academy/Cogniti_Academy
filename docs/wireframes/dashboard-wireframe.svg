@@ -1,0 +1,78 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="750" fill="#FFFFFF"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="220" height="750" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="24" y="28" width="30" height="30" fill="#D1D5DB" stroke="#6B7280" stroke-width="2"/>
+  <rect x="66" y="36" width="120" height="14" fill="#9CA3AF"/>
+
+  <g font-size="13" fill="#374151">
+    <rect x="20" y="90" width="180" height="30" fill="#E5E7EB" stroke="#6B7280"/>
+    <text x="30" y="110">[x] Dashboard (activo)</text>
+    <rect x="20" y="126" width="180" height="26" fill="none" stroke="#D1D5DB" stroke-dasharray="3 2"/>
+    <text x="30" y="144" fill="#9CA3AF">Catalogo de Rutas</text>
+    <rect x="20" y="158" width="180" height="26" fill="none" stroke="#D1D5DB" stroke-dasharray="3 2"/>
+    <text x="30" y="176" fill="#9CA3AF">Mis Cursos</text>
+    <rect x="20" y="190" width="180" height="26" fill="none" stroke="#D1D5DB" stroke-dasharray="3 2"/>
+    <text x="30" y="208" fill="#9CA3AF">Certificaciones</text>
+    <rect x="20" y="222" width="180" height="26" fill="none" stroke="#D1D5DB" stroke-dasharray="3 2"/>
+    <text x="30" y="240" fill="#9CA3AF">Mentoria IA</text>
+  </g>
+  <text x="20" y="720" font-size="11" fill="#9CA3AF">Sprint 1 . MVP</text>
+
+  <!-- Topbar -->
+  <rect x="220" y="0" width="980" height="70" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="252" y="20" width="260" height="32" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-dasharray="3 2"/>
+  <text x="264" y="40" font-size="12" fill="#9CA3AF">buscar cursos, rutas...</text>
+
+  <circle cx="1010" cy="36" r="16" fill="#E5E7EB" stroke="#9CA3AF"/>
+  <circle cx="1054" cy="36" r="16" fill="#E5E7EB" stroke="#9CA3AF"/>
+  <circle cx="1098" cy="36" r="16" fill="#D1D5DB" stroke="#6B7280"/>
+  <rect x="1120" y="24" width="70" height="12" fill="#D1D5DB"/>
+  <rect x="1120" y="40" width="50" height="8" fill="#E5E7EB"/>
+
+  <!-- Contenido -->
+  <rect x="252" y="96" width="360" height="24" fill="#9CA3AF"/>
+  <rect x="252" y="128" width="480" height="14" fill="#E5E7EB"/>
+  <text x="252" y="90" font-size="12" fill="#9CA3AF">saludo + subtitulo</text>
+
+  <!-- accesos rapidos -->
+  <g>
+    <rect x="252" y="160" width="220" height="90" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+    <rect x="472" y="160" width="220" height="90" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+    <rect x="692" y="160" width="220" height="90" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+    <rect x="912" y="160" width="220" height="90" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+  </g>
+  <text x="252" y="152" font-size="12" fill="#9CA3AF">accesos rapidos (4 tarjetas)</text>
+
+  <!-- continuar aprendiendo -->
+  <text x="252" y="290" font-size="16" fill="#374151">Continuar aprendiendo</text>
+  <rect x="1050" y="278" width="80" height="14" fill="#D1D5DB"/>
+
+  <g>
+    <rect x="252" y="310" width="280" height="180" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+    <rect x="252" y="310" width="280" height="80" fill="#E5E7EB"/>
+    <rect x="264" y="404" width="200" height="14" fill="#D1D5DB"/>
+    <rect x="264" y="430" width="256" height="6" fill="#E5E7EB"/>
+    <rect x="264" y="430" width="150" height="6" fill="#9CA3AF"/>
+
+    <rect x="552" y="310" width="280" height="180" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+    <rect x="552" y="310" width="280" height="80" fill="#E5E7EB"/>
+    <rect x="564" y="404" width="200" height="14" fill="#D1D5DB"/>
+    <rect x="564" y="430" width="256" height="6" fill="#E5E7EB"/>
+    <rect x="564" y="430" width="100" height="6" fill="#9CA3AF"/>
+
+    <rect x="852" y="310" width="280" height="180" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+    <rect x="852" y="310" width="280" height="80" fill="#E5E7EB"/>
+    <rect x="864" y="404" width="200" height="14" fill="#D1D5DB"/>
+    <rect x="864" y="430" width="256" height="6" fill="#E5E7EB"/>
+    <rect x="864" y="430" width="40" height="6" fill="#9CA3AF"/>
+  </g>
+
+  <!-- cursos completados -->
+  <text x="252" y="536" font-size="16" fill="#374151">Cursos completados</text>
+  <rect x="252" y="556" width="880" height="50" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+  <rect x="252" y="614" width="880" height="50" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+
+  <text x="20" y="740" font-size="13" fill="#9CA3AF">WIREFRAME - Dashboard - Cogniti Academy - SCRUM-15</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "cogniti-academy-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend de autenticacion real (SCRUM-12). Sustituye MongoDB Atlas por un archivo JSON local hasta que exista un cluster real.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
