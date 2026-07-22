@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { signOut, useSession } from "next-auth/react";
 import { clearSession, getSession } from "@/lib/session";
 
 const inProgressCourses = [
@@ -44,20 +45,25 @@ function notifySoon(e) {
 
 export default function DashboardPage() {
   const router = useRouter();
-  // Se lee una sola vez al montar; localStorage no cambia por fuera de esta pestaña.
-  const [session] = useState(() => getSession());
+  const { data: nextAuthSession, status } = useSession();
+  const [localSession] = useState(() => getSession());
+
+  const session = nextAuthSession
+    ? { name: nextAuthSession.user.name, email: nextAuthSession.user.email, provider: nextAuthSession.provider || "oauth" }
+    : localSession;
 
   useEffect(() => {
+    if (status === "loading") return;
     if (!session) router.replace("/");
-  }, [session, router]);
+  }, [session, status, router]);
 
   function handleLogout() {
     clearSession();
-    router.push("/");
+    if (nextAuthSession) signOut({ callbackUrl: "/" });
+    else router.push("/");
   }
 
-  // Evita parpadeo de contenido protegido mientras se verifica la sesión
-  if (!session) return null;
+  if (status === "loading" || !session) return null;
 
   const firstName = session.name.split(" ")[0];
 

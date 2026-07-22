@@ -2,6 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { signIn, useSession } from "next-auth/react";
+import { FcGoogle } from "react-icons/fc";
+import { FaGithub } from "react-icons/fa";
 import { getSession, loginWithCredentials, setSession } from "@/lib/session";
 
 function isValidEmail(value) {
@@ -56,13 +59,8 @@ export default function LoginPage() {
     }
   }
 
-  function handleOAuth(provider) {
-    setBanner({ type: "success", message: `Simulando autenticación con ${provider}...` });
-    const user =
-      provider === "Google"
-        ? { email: "estudiante@gmail.com", name: "Estudiante Google" }
-        : { email: "estudiante@github.com", name: "Estudiante GitHub" };
-    setTimeout(() => goToDashboard(user, provider), 700);
+  async function handleOAuth(provider) {
+    await signIn(provider.toLowerCase(), { callbackUrl: "/dashboard" });
   }
 
   function handleForgotPassword(e) {
@@ -158,8 +156,8 @@ export default function LoginPage() {
           <div className="divider">O continúa con</div>
 
           <div className="oauth-row">
-            <button className="btn-oauth" type="button" onClick={() => handleOAuth("Google")}>🔵 Google</button>
-            <button className="btn-oauth" type="button" onClick={() => handleOAuth("GitHub")}>⬛ GitHub</button>
+            <button className="btn-oauth" type="button" onClick={() => handleOAuth("Google")}><FcGoogle size={18} /> Google</button>
+            <button className="btn-oauth" type="button" onClick={() => handleOAuth("GitHub")}><FaGithub size={18} /> GitHub</button>
           </div>
 
           <div className="demo-hint">
