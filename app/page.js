@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { signIn, useSession } from "next-auth/react";
 import { FcGoogle } from "react-icons/fc";
 import { FaGithub } from "react-icons/fa";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { getSession, loginWithCredentials, setSession } from "@/lib/session";
 
 function isValidEmail(value) {
@@ -134,7 +135,7 @@ export default function LoginPage() {
                   onChange={(e) => setPassword(e.target.value)}
                 />
                 <button type="button" className="toggle-pass" onClick={() => setShowPassword((v) => !v)}>
-                  {showPassword ? "OCULTAR" : "VER"}
+                  {showPassword ? <FaEyeSlash size={16} /> : <FaEye size={16} />}
                 </button>
               </div>
               <div className="error-msg">Mínimo 6 caracteres.</div>
@@ -161,7 +162,10 @@ export default function LoginPage() {
           </div>
 
           <div className="demo-hint">
-            Cuenta de prueba (simulada): <code>demo@cogniti.academy</code> / <code>demo1234</code>
+            ¿No tienes cuenta? <a href="/register" className="link-muted">Crear cuenta</a>
+          </div>
+          <div className="demo-hint" style={{ marginTop: 8 }}>
+            Cuenta de prueba: <code>demo@cogniti.academy</code> / <code>demo1234</code>
           </div>
         </div>
       </section>
